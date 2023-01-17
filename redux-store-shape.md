@@ -1,5 +1,3 @@
-Welcome to the API-Project-BreezeBnB wiki!
-
 AirBnB store shape.
 
 ```js
